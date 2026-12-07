@@ -1569,7 +1569,7 @@ name = "nddev-device-sync-clipboard"
 version = "0.0.1-alpha.7"
 dependencies = [
  "arboard",
- "jni 0.22.4",
+ "jni 0.21.1",
  "js-sys",
  "nddev-device-sync-accounts",
  "nddev-device-sync-adapter-io",
