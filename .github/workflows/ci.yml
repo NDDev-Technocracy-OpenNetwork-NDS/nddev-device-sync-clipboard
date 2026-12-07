@@ -20,7 +20,8 @@ jobs:
       setup: true
       rust-version: 1.100.1
       rust-components: clippy,rustfmt
-      rust-targets: wasm32-unknown-unknown
+      rust-targets: wasm32-unknown-unknown,aarch64-linux-android
+      android-sdk: ndk@30.0.16248370
       bun-version: 1.4.5
       tools: cargo-shear@1.14.1
       tool-assets: .github/ci-tools.json

@@ -1,10 +1,10 @@
 use super::Error;
-use jni::{
+use jni_legacy::{
     JNIEnv,
     objects::{JObject, JString, JValue},
 };
 use zeroize::Zeroizing;
-fn failure<T>(value: Result<T, jni::errors::Error>) -> Result<T, Error> {
+fn failure<T>(value: Result<T, jni_legacy::errors::Error>) -> Result<T, Error> {
     value.map_err(|_| Error::Unavailable)
 }
 fn manager<'local>(
